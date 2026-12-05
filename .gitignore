@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Benchmark and profiling artifacts
+profile.stats
+profile_optimized.stats
+profile_results/
+profile_results_optimized/
+*.prof
+
+# Final benchmark output
+final_benchmark/
