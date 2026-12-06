@@ -105,4 +105,5 @@ AI-assisted changes were evaluated through automated tests, benchmark comparison
 - Candidate Name: Mohana A
 - Registration/Roll Number: 2023503042
 - Public GitHub Repository: https://github.com/MohanaJeyaraj-01/PS3-Market-Making-Agent
-- Frozen Commit SHA: 8b3590ad1f5860bafa4f623e53ae5c5d199a647f
+- Frozen Commit SHA: ff93fd666223763137101cfd6df414bea513ab7d
+- Frozen Tag: v1.0-frozen
