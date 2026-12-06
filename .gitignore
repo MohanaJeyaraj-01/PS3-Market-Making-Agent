@@ -231,3 +231,8 @@ profile_results_optimized/
 
 # Final benchmark output
 final_benchmark/
+
+Add-Content .gitignore "`n# Generated benchmark reports`nbenchmark_results/"
+
+# Generated benchmark reports
+benchmark_results/
