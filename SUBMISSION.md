@@ -102,7 +102,7 @@ AI-assisted changes were evaluated through automated tests, benchmark comparison
 
 **Submission Details**
 
-- Candidate Name: [Enter your name]
-- Registration/Roll Number: [Enter your details]
-- Public GitHub Repository: [Insert repository URL]
-- Frozen Commit SHA: [Insert final commit SHA]
+- Candidate Name: Mohana A
+- Registration/Roll Number: 2023503042
+- Public GitHub Repository: https://github.com/MohanaJeyaraj-01/PS3-Market-Making-Agent
+- Frozen Commit SHA: 8b3590ad1f5860bafa4f623e53ae5c5d199a647f
